@@ -2,5 +2,5 @@
 
 ## Setup
 
-Please follow [installation guide]() to install extension in Firefox.
+Please follow [installation guide](Installation-Guide) to install extension in Firefox.
 
