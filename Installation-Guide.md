@@ -1,5 +1,3 @@
-# Installation Guide
-
 For now the extension is not published publicly on Mozzila webpage, therefore it needs to be installed manually.
 
 1. Visit [release page](https://github.com/Jamsek-m/me-time-display/releases) and download file **installer.xpi**
